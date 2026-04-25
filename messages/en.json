@@ -1,0 +1,189 @@
+{
+  "nav": {
+    "producto": "Product",
+    "como": "How it works",
+    "casos": "Use cases",
+    "precios": "Pricing",
+    "faq": "FAQ",
+    "login": "Log in",
+    "cta": "Start free →"
+  },
+  "hero": {
+    "eyebrow": "AI customer service · Multi-channel",
+    "title1": "One system handles all your customers.",
+    "title2": "On every channel.",
+    "title3": "24/7.",
+    "sub": "Zero is AI customer service that replies on WhatsApp, Instagram, email, and your website — with the consistency of a human team, at a fraction of the cost.",
+    "ctaPrimary": "Start free for 14 days",
+    "ctaSecondary": "Watch demo",
+    "trust": "No credit card · 10-minute setup · Bilingual ES/EN"
+  },
+  "problem": {
+    "eyebrow": "The problem",
+    "heading": "Serving customers in 2026 is an operational disaster.",
+    "sub": "Each channel is a separate inbox. Every hour without a reply is a customer lost.",
+    "pains": [
+      { "k": "4+", "label": "separate inboxes", "body": "WhatsApp, Instagram, email, Messenger, web chat. Nobody knows where the last message is." },
+      { "k": "6h", "label": "average response time", "body": "The customer asked yesterday. Your competitor already helped them." },
+      { "k": "0%", "label": "cross-channel memory", "body": "The customer emailed, then messaged on WhatsApp. They have to explain everything again." },
+      { "k": "—", "label": "rigid chatbots", "body": "Decision trees that frustrate the customer and damage your brand." }
+    ]
+  },
+  "what": {
+    "eyebrow": "What is Zero",
+    "heading": "Customer service, reinvented.",
+    "sub": "Three principles. One platform.",
+    "pillars": [
+      {
+        "tag": "01 · Multi-channel",
+        "t": "Truly multi-channel",
+        "d": "WhatsApp, Instagram DM, email, web chat, Telegram, and Messenger. One inbox, one conversation — no matter where the customer writes.",
+        "channels": ["WhatsApp", "Instagram", "Email", "Web Chat", "Telegram", "Messenger"]
+      },
+      {
+        "tag": "02 · Real AI",
+        "t": "AI that truly understands",
+        "d": "Not a decision tree. Zero reads the full conversation, knows your catalog, prices, and tone — and responds like your best agent would.",
+        "channels": ["Full context", "Persistent memory", "Knows your business"]
+      },
+      {
+        "tag": "03 · Bilingual",
+        "t": "Natively bilingual ES/EN",
+        "d": "Responds in Spanish or English based on the customer's language, with the naturalness of a native speaker. No robotic translations, no duplicate content.",
+        "channels": ["Español nativo", "English native", "Auto-detection"]
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "How it works",
+    "heading": "From zero to 24/7 in a single day.",
+    "sub": "No development. No migration. No IT team.",
+    "steps": [
+      { "n": "01", "t": "Connect your channels", "d": "WhatsApp Business, Instagram, your email, your website. One click per channel. Zero syncs with your Google Calendar, Stripe, and CRM.", "time": "10 min" },
+      { "n": "02", "t": "Zero learns your business", "d": "Upload your catalog, FAQs, prices, and policies. Zero ingests everything, understands your tone, and builds a living knowledge base.", "time": "30 min" },
+      { "n": "03", "t": "Zero serves 24/7", "d": "Activate Zero and it answers from the very first second. Monitor everything from the dashboard — and Zero escalates to a human when needed.", "time": "Right now" }
+    ]
+  },
+  "uses": {
+    "eyebrow": "Use cases",
+    "heading": "For SMBs that can't afford to lose a single customer.",
+    "cards": [
+      {
+        "tag": "Professional services",
+        "t": "Clinics, consultancies, firms",
+        "d": "Schedule appointments, answer FAQs, remind patients of their visit. You see the patient; Zero handles the coordination.",
+        "metrics": [{ "k": "+42%", "l": "booked appointments" }, { "k": "-80%", "l": "no-shows" }]
+      },
+      {
+        "tag": "Local commerce",
+        "t": "Barbershops, salons, restaurants",
+        "d": "WhatsApp reservations, live menus, location and hours questions. Serve customers while you're serving the chair.",
+        "metrics": [{ "k": "3x", "l": "digital reservations" }, { "k": "24/7", "l": "availability" }]
+      },
+      {
+        "tag": "E-commerce",
+        "t": "Online stores · marketplaces",
+        "d": "Order tracking, exchanges, returns, product recommendations. Zero knows your Shopify, Stripe, and inventory.",
+        "metrics": [{ "k": "-65%", "l": "tickets to human" }, { "k": "+28%", "l": "DM→sale conversion" }]
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Features",
+    "heading": "Everything you need. Nothing you don't.",
+    "list": [
+      { "t": "Unified multi-channel", "d": "WhatsApp, Instagram, email, web, Telegram, Messenger — all in one inbox." },
+      { "t": "Bilingual ES / EN", "d": "Responds in the customer's language, with natural tone." },
+      { "t": "Unified dashboard", "d": "One interface to view, edit, and take over conversations from any channel." },
+      { "t": "Human handoff", "d": "Zero detects when to escalate — with all context already prepared." },
+      { "t": "CRM integration", "d": "HubSpot, Pipedrive, Zoho, Salesforce, and Sheets. Leads synced in real time." },
+      { "t": "Live analytics", "d": "CSAT, response time, resolution rate, volume by channel." },
+      { "t": "Spanish-language support", "d": "A real team, in Florida, that speaks your language. No English tickets or translations." },
+      { "t": "Enterprise-grade security", "d": "SOC 2, end-to-end encryption, GDPR and LGPD compliant." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "heading": "One plan. No surprises.",
+    "sub": "Start with 14 days free. When you've used them, you move to Básico — a single plan, no per-seat fees, no locked channels.",
+    "tiers": [
+      {
+        "name": "Free trial",
+        "price": "$0",
+        "period": "14 days",
+        "tagline": "Try the agent on your real business",
+        "bullets": ["300,000 tokens included", "All channels active", "Bilingual ES / EN", "Live unified dashboard", "No credit card"],
+        "cta": "Start free trial",
+        "featured": false
+      },
+      {
+        "name": "Básico",
+        "price": "$59",
+        "period": "/mo",
+        "tagline": "For SMBs that serve customers every day",
+        "bullets": ["3,000,000 tokens / month", "WhatsApp, Telegram and more channels", "Native bilingual ES / EN", "Unified inbox · human handoff", "Bookings with Google Calendar", "Spanish-speaking support"],
+        "cta": "Start now",
+        "featured": true,
+        "badge": "Current plan"
+      }
+    ],
+    "note": "Need higher volume or a custom plan? Email sales@navapex.com and we'll tailor something for your operation."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "heading": "Frequently asked questions.",
+    "items": [
+      { "q": "Do I have to change my current tools?", "a": "No. Zero connects with your existing channels (WhatsApp Business, Instagram, your email) and your current CRM. You don't migrate anything — you just connect." },
+      { "q": "How hard is it to set up?", "a": "Ten minutes to connect channels, thirty to upload your catalog and FAQs. You can have Zero serving customers live before lunch." },
+      { "q": "Does Zero replace my human team?", "a": "No. Zero handles 70–80% of routine volume — FAQs, reservations, tracking, hours. When it detects a human is needed, it transfers the conversation with all context ready." },
+      { "q": "Does it work equally well in Spanish and English?", "a": "Yes. Zero is natively bilingual — it detects the customer's language and responds with the naturalness of a native speaker, without automatic translations." },
+      { "q": "What about my customers' privacy?", "a": "Zero complies with GDPR, LGPD, and SOC 2. End-to-end encryption, data stored in regions you choose, and we never use your data to train third-party models." }
+    ]
+  },
+  "finalCta": {
+    "heading": "Stop losing customers because you didn't respond in time.",
+    "sub": "Try Zero free for 14 days. No card. No commitment.",
+    "ctaPrimary": "Start free for 14 days",
+    "ctaSecondary": "Schedule a demo"
+  },
+  "footer": {
+    "tagline": "Zero · by Navapex",
+    "desc": "Multi-channel AI customer service, built for Latin SMBs in Florida and LATAM. From Umatilla, FL.",
+    "cols": [
+      {
+        "h": "Product",
+        "links": [
+          { "label": "What is Zero", "href": "#producto" },
+          { "label": "How it works", "href": "#como" },
+          { "label": "Pricing", "href": "#precios" },
+          { "label": "Sign in", "href": "https://app.zero.navapex.com/login" },
+          { "label": "Start free", "href": "https://app.zero.navapex.com/register" }
+        ]
+      },
+      {
+        "h": "Use cases",
+        "links": [
+          { "label": "Professional services", "href": "#casos" },
+          { "label": "Local commerce", "href": "#casos" },
+          { "label": "E-commerce", "href": "#casos" },
+          { "label": "FAQ", "href": "#faq" }
+        ]
+      },
+      {
+        "h": "Company",
+        "links": [
+          { "label": "Navapex", "href": "mailto:hello@navapex.com" },
+          { "label": "Contact", "href": "mailto:hello@navapex.com" },
+          { "label": "Sales", "href": "mailto:sales@navapex.com" }
+        ]
+      },
+      {
+        "h": "Legal",
+        "links": [
+          { "label": "Privacy", "href": "#" },
+          { "label": "Terms", "href": "#" }
+        ]
+      }
+    ]
+  }
+}
