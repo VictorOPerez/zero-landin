@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:api.anthropic.com)",
+      "Bash(gunzip -c \"C:\\\\Users\\\\vikto\\\\.claude\\\\projects\\\\C--Users-vikto-OneDrive-Desktop-proyectos-personales-1260315022709-zero-zero-landing-zero-landing\\\\8ef13101-e25d-4fd1-a65b-19d45bf59377\\\\tool-results\\\\webfetch-1776567427705-zg3yzb.bin\")",
+      "Bash(tar -x -C /tmp/zero-design)",
+      "Read(//tmp/**)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npx next *)",
+      "Bash(npm run *)"
+    ]
+  }
+}

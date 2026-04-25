@@ -1,5 +1,6 @@
 import { useTranslations } from 'next-intl';
 import Link from 'next/link';
+import Logo from '../ui/Logo';
 
 const navLinks = [
   { key: 'producto', href: '#producto' },
@@ -27,22 +28,9 @@ export default function Nav() {
         <Link
           href="/"
           aria-label="Zero — inicio"
-          className="flex items-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 rounded"
+          className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 rounded"
         >
-          <span
-            className="text-xl font-bold tracking-tight"
-            style={{
-              background: 'var(--grad)',
-              WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent',
-              backgroundClip: 'text',
-            }}
-          >
-            Zero
-          </span>
-          <span className="text-xs text-[#5a5d7a] font-mono tracking-widest uppercase">
-            by Navapex
-          </span>
+          <Logo size={28} showTagline />
         </Link>
 
         {/* Desktop nav links */}

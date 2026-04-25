@@ -1,5 +1,6 @@
 import { useTranslations } from 'next-intl';
 import Link from 'next/link';
+import Logo from '../ui/Logo';
 
 export default function Footer() {
   const t = useTranslations('footer');
@@ -20,17 +21,7 @@ export default function Footer() {
           {/* Brand column */}
           <div className="col-span-2">
             <div className="mb-3">
-              <span
-                className="text-2xl font-bold tracking-tight"
-                style={{
-                  background: 'var(--grad)',
-                  WebkitBackgroundClip: 'text',
-                  WebkitTextFillColor: 'transparent',
-                  backgroundClip: 'text',
-                }}
-              >
-                Zero
-              </span>
+              <Logo size={32} showTagline />
             </div>
             <p className="text-sm text-[#5a5d7a] leading-relaxed max-w-xs">
               {t('desc')}
