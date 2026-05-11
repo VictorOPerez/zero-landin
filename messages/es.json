@@ -180,8 +180,8 @@
       {
         "h": "Legal",
         "links": [
-          { "label": "Privacidad", "href": "#" },
-          { "label": "Términos", "href": "#" }
+          { "label": "Privacidad", "href": "/privacy" },
+          { "label": "Términos", "href": "/terms" }
         ]
       }
     ]
