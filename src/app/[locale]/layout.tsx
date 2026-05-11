@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 import { Inter_Tight, Fraunces, JetBrains_Mono } from 'next/font/google';
-import { NextIntlClientProvider } from 'next-intl';
-import { getMessages } from 'next-intl/server';
+import { NextIntlClientProvider, hasLocale } from 'next-intl';
+import { getMessages, setRequestLocale } from 'next-intl/server';
 import { routing } from '../../../i18n/routing';
 import '../globals.css';
 
@@ -67,6 +68,15 @@ export default async function LocaleLayout(props: {
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await props.params;
+  // Sin esto, Next.js routea cualquier primera segmento (ej. /terms, /foo)
+  // como si fuera una locale válida y renderiza la homepage con
+  // lang="terms". Rompe los links del Footer (`/privacy`, `/terms`) y
+  // confunde a Google al hacer crawl. 404 explícito para locales no
+  // listadas en routing.locales.
+  if (!hasLocale(routing.locales, locale)) {
+    notFound();
+  }
+  setRequestLocale(locale);
   const messages = await getMessages();
 
   return (

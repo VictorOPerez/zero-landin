@@ -1,5 +1,5 @@
 import { useTranslations } from 'next-intl';
-import Link from 'next/link';
+import { Link } from '../../../i18n/navigation';
 import Logo from '../ui/Logo';
 
 export default function Footer() {
@@ -36,17 +36,32 @@ export default function Footer() {
               </h3>
               <ul className="flex flex-col gap-2.5">
                 {col.links.map((link) => {
-                  const isExternal = link.href.startsWith('http');
+                  // Externos (https://, mailto:) y anchors (#producto) NO
+                  // pasan por next-intl Link — éste solo prepara locale para
+                  // paths internos absolutos como /privacy y /terms.
+                  const isExternal =
+                    link.href.startsWith('http') ||
+                    link.href.startsWith('mailto:') ||
+                    link.href.startsWith('tel:');
+                  const isAnchor = link.href.startsWith('#');
+                  const className =
+                    'text-sm text-[#5a5d7a] hover:text-[#9a9cb8] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 rounded';
                   return (
                     <li key={link.label}>
-                      <Link
-                        href={link.href}
-                        target={isExternal ? '_blank' : undefined}
-                        rel={isExternal ? 'noopener noreferrer' : undefined}
-                        className="text-sm text-[#5a5d7a] hover:text-[#9a9cb8] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 rounded"
-                      >
-                        {link.label}
-                      </Link>
+                      {isExternal || isAnchor ? (
+                        <a
+                          href={link.href}
+                          target={isExternal && link.href.startsWith('http') ? '_blank' : undefined}
+                          rel={isExternal && link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
+                          className={className}
+                        >
+                          {link.label}
+                        </a>
+                      ) : (
+                        <Link href={link.href} className={className}>
+                          {link.label}
+                        </Link>
+                      )}
                     </li>
                   );
                 })}
